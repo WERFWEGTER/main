@@ -1,9 +1,7 @@
 #include "OSSLDevice.h"
 #include <time.h>
 #include "SDF.h"
-
 using namespace cm;
-
 int SDF_OpenDevice(void** phDeviceHandle)
 {
 	Device* hDevice = new OSSLDevice();
